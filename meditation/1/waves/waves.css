@@ -1,0 +1,61 @@
+#container-countdown {
+    display: flex;
+    flex-direction: column;
+    align-items: center ;
+    justify-content: center;
+    background: #f0f3f5;
+    opacity: 0.8;
+    box-shadow: 0px 0px 16px #352691;
+    border-radius: 50%;
+    padding: 30px; 
+    width: 100px;
+    height: 100px;
+}
+
+.container {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+}
+
+.container-playPause {
+    margin-top: 5px;
+    padding-bottom: 10px;
+}
+
+.container-playPause:hover {
+    color: #352691;
+    text-shadow: 0px 0px 20px #352691;
+    font-size: 20px;
+}
+
+#countdown {
+    font-size: 40px;
+    margin-bottom: 0;
+}
+
+#myVideo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  
+    z-index: -1;
+}
+
+#myButton {
+    border: none;
+    background-color: #f0f3f5; 
+    opacity: 0.8;
+    font-size: 25px;
+    padding: 5px;
+}
+
+@media all and (max-width: 500px){
+    #myButton {
+        background-color: white;
+    }
+}

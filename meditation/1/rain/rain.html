@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rain meditation🌧</title>
+    <link rel="stylesheet" href="rain.css">
+</head>
+<body>
+ 
+    <div class="container">
+        <div id="container-countdown">
+         <p id="countdown">Start</p>
+         <button id="myButton">
+             <div class="container-playPause">
+                 <i class="fa-solid fa-pause"></i>
+                 <i class="fa-solid fa-play"></i>
+     
+             </div>
+           </button>
+        </div>
+     </div>
+
+    <audio id="player" loop>
+        <source src="Stormy_rainy_ambaince__48khz_24bit_.mp3" type="audio/mpeg">
+    </audio>
+        
+    <video autoplay="autoplay" loop="loop" muted defaultMuted playsinline id="myVideo">
+        <source src="https://www.pexels.com/download/video/4828773/" type="video/mp4">
+    </video>
+     
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://kit.fontawesome.com/7822cbdc99.js" crossorigin="anonymous"></script>
+    <script src="rain.js"></script>
+</body>
+</html>
